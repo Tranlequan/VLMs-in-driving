@@ -1,0 +1,2 @@
+[console_scripts]
+nuplan-predicate-kg = nuplan_predicate_kg.cli:main

@@ -1,0 +1,16 @@
+pandas>=2.0
+numpy>=1.23
+pyyaml>=6.0
+pydantic>=2.5
+rdflib>=7.0
+shapely>=2.0
+networkx>=3.1
+tqdm>=4.66
+
+[dev]
+pytest>=8
+ruff>=0.5
+mypy>=1.10
+
+[nuplan]
+nuplan-devkit @ git+https://github.com/motional/nuplan-devkit.git
